@@ -1,1 +1,2 @@
-Welcome to the guildedjs-prompter wiki!
+# Welcome to the wiki!
+This will be used to show documentation and other cool stuff.
